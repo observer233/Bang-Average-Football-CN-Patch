@@ -1,0 +1,80 @@
+# Bang Average Football CN Patch - 自动 Release 流水线
+# 触发：推送形如 v*.*.* 的 git tag（如 v1.0.0）
+# 产出：三个独立 ZIP 上传到 GitHub Release
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*.*.*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Extract version from tag
+        id: ver
+        shell: bash
+        run: |
+          TAG="${GITHUB_REF#refs/tags/}"
+          VER="${TAG#v}"
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "version=$VER" >> "$GITHUB_OUTPUT"
+          echo "Detected tag=$TAG version=$VER"
+
+      - name: Build release zips
+        run: |
+          python scripts/build_patch.py --version "${{ steps.ver.outputs.version }}" --out dist
+
+      - name: Read CHANGELOG body for release notes
+        id: notes
+        shell: bash
+        run: |
+          # 提取本次 tag 对应版本的 CHANGELOG 段落作为发布说明
+          # 若未提取到则回退到完整 CHANGELOG
+          python - <<'PY'
+          import re, sys, os
+          ver = "${{ steps.ver.outputs.version }}"
+          path = "CHANGELOG.md"
+          if not os.path.isfile(path):
+              print("No CHANGELOG.md found.")
+              sys.exit(0)
+          with open(path, encoding="utf-8") as f:
+              content = f.read()
+          # 匹配 ## v<ver> 或 ## <ver> 段落
+          pattern = re.compile(rf"(?ms)^## (?:v)?{re.escape(ver)}\b.*?(?=^## (?:v)?\d+\.\d+\.\d+\b|\Z)", )
+          m = pattern.search(content)
+          body = m.group(0) if m else content
+          # 写到 GITHUB_ENV 让下一步使用
+          with open(os.environ["GITHUB_ENV"], "a", encoding="utf-8") as env:
+              # 用 heredoc 风格写入多行变量
+              env.write("RELEASE_BODY<<EOF_BANGAVERAGE_CN\n")
+              env.write(body)
+              env.write("\nEOF_BANGAVERAGE_CN\n")
+          PY
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.ver.outputs.tag }}
+          name: ${{ steps.ver.outputs.tag }}
+          body: ${{ env.RELEASE_BODY }}
+          draft: false
+          prerelease: false
+          files: |
+            dist/BangAverageFootball_CN_Patch_v${{ steps.ver.outputs.version }}.zip
+            dist/Database_Mod_2122_EPL.zip
+            dist/Database_Mod_1314_LaLiga.zip

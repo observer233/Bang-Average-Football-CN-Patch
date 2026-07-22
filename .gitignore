@@ -1,0 +1,64 @@
+# =============================================================================
+# Bang Average Football CN Patch - .gitignore
+# =============================================================================
+
+# ---- 原版游戏二进制大文件（不追踪，避免仓库膨胀）----
+game.exe
+game_backup.exe
+game.ico
+OpenAL32.dll
+SDL2.dll
+
+# ---- Love2D 引擎运行时二进制（不追踪）----
+*.dll
+lovec.exe
+*.so
+*.dylib
+
+# ---- 原版完整游戏源码（仅追踪 src/ 中的汉化修改文件）----
+game_src/
+
+# ---- 临时打包与构建产物 ----
+_build_game.py
+_gen_databases.py
+*.zip
+!database_mods/**/*.zip
+dist/
+build/
+*.log
+
+# ---- 日志与缓存 ----
+logs/
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# ---- IDE / 编辑器 ----
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+
+# ---- Love2D / Lua ----
+*.out
+*.o
+*.a
+
+# ---- 用户存档与设置（不追踪）----
+user_data/
+saves/

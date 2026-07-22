@@ -1,0 +1,6703 @@
+{
+  "display_name": "13-14 La Liga",
+  "gender": "male",
+  "players": [
+    {
+      "id": "THIBAUTCOURTOIS_238",
+      "team_id": "ATM",
+      "info": {
+        "first_name": "Thibaut",
+        "last_name": "Courtois",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 1,
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 6,
+        "shooting": 2,
+        "power": 7,
+        "control": 5,
+        "tackling": 3,
+        "handling": 9,
+        "agility": 7
+      }
+    },
+    {
+      "id": "JUANFRANTORRES_239",
+      "team_id": "ATM",
+      "info": {
+        "first_name": "Juanfran",
+        "last_name": "Torres",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 20,
+      "positions": [
+        "RB",
+        "RM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 7,
+        "shooting": 5,
+        "power": 6,
+        "control": 7,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "DIEGOGODIN_240",
+      "team_id": "ATM",
+      "info": {
+        "first_name": "Diego",
+        "last_name": "Godin",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "STUBBLE"
+      },
+      "shirt_number": 2,
+      "positions": [
+        "CB"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 6,
+        "shooting": 4,
+        "power": 7,
+        "control": 7,
+        "tackling": 9,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "MIRANDABARROS_241",
+      "team_id": "ATM",
+      "info": {
+        "first_name": "Miranda",
+        "last_name": "Barros",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 23,
+      "positions": [
+        "CB"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 6,
+        "shooting": 3,
+        "power": 7,
+        "control": 7,
+        "tackling": 8,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "FELIPELUIS_242",
+      "team_id": "ATM",
+      "info": {
+        "first_name": "Felipe",
+        "last_name": "Luis",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 3,
+      "positions": [
+        "LB",
+        "LM"
+      ],
+      "stats": {
+        "speed": 8,
+        "passing": 7,
+        "shooting": 4,
+        "power": 6,
+        "control": 7,
+        "tackling": 7,
+        "handling": 1,
+        "agility": 7
+      }
+    },
+    {
+      "id": "TIAGOMENDES_243",
+      "team_id": "ATM",
+      "info": {
+        "first_name": "Tiago",
+        "last_name": "Mendes",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 5,
+      "positions": [
+        "DCM",
+        "CM"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 7,
+        "shooting": 5,
+        "power": 7,
+        "control": 7,
+        "tackling": 7,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "KOKERESURRECCION_244",
+      "team_id": "ATM",
+      "info": {
+        "first_name": "Koke",
+        "last_name": "Resurreccion",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 6,
+      "positions": [
+        "CM",
+        "RM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 8,
+        "shooting": 6,
+        "power": 6,
+        "control": 8,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 7
+      }
+    },
+    {
+      "id": "RAULGARCIA_245",
+      "team_id": "ATM",
+      "info": {
+        "first_name": "Raul",
+        "last_name": "Garcia",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 21,
+      "positions": [
+        "ACM",
+        "CM"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 7,
+        "shooting": 7,
+        "power": 8,
+        "control": 7,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "ARDATURAN_246",
+      "team_id": "ATM",
+      "info": {
+        "first_name": "Arda",
+        "last_name": "Turan",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 10,
+      "positions": [
+        "RM",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 8,
+        "shooting": 6,
+        "power": 6,
+        "control": 8,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 7
+      }
+    },
+    {
+      "id": "DAVIDVILLA_247",
+      "team_id": "ATM",
+      "info": {
+        "first_name": "David",
+        "last_name": "Villa",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 9,
+      "positions": [
+        "SC",
+        "LM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 7,
+        "shooting": 9,
+        "power": 7,
+        "control": 8,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "DIEGOCOSTA_248",
+      "team_id": "ATM",
+      "info": {
+        "first_name": "Diego",
+        "last_name": "Costa",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "STUBBLE"
+      },
+      "shirt_number": 19,
+      "positions": [
+        "SC"
+      ],
+      "stats": {
+        "speed": 8,
+        "passing": 6,
+        "shooting": 8,
+        "power": 9,
+        "control": 7,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "ADRIANLOPEZ_249",
+      "team_id": "ATM",
+      "info": {
+        "first_name": "Adrian",
+        "last_name": "Lopez",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 7,
+      "positions": [
+        "SC",
+        "LM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 6,
+        "shooting": 6,
+        "power": 5,
+        "control": 7,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "LEOBAPTISTAO_250",
+      "team_id": "ATM",
+      "info": {
+        "first_name": "Leo",
+        "last_name": "Baptistao",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 11,
+      "positions": [
+        "SC",
+        "RM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 5,
+        "shooting": 6,
+        "power": 6,
+        "control": 6,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "VICTORVALDES_251",
+      "team_id": "FCB",
+      "info": {
+        "first_name": "Victor",
+        "last_name": "Valdes",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 1,
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 7,
+        "shooting": 2,
+        "power": 5,
+        "control": 5,
+        "tackling": 3,
+        "handling": 8,
+        "agility": 6
+      }
+    },
+    {
+      "id": "DANIALVES_252",
+      "team_id": "FCB",
+      "info": {
+        "first_name": "Dani",
+        "last_name": "Alves",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 22,
+      "positions": [
+        "RB",
+        "RM"
+      ],
+      "stats": {
+        "speed": 9,
+        "passing": 7,
+        "shooting": 5,
+        "power": 6,
+        "control": 7,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 8
+      }
+    },
+    {
+      "id": "GERARDPIQUE_253",
+      "team_id": "FCB",
+      "info": {
+        "first_name": "Gerard",
+        "last_name": "Pique",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 3,
+      "positions": [
+        "CB"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 7,
+        "shooting": 4,
+        "power": 7,
+        "control": 7,
+        "tackling": 7,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "CARLESPUYOL_254",
+      "team_id": "FCB",
+      "info": {
+        "first_name": "Carles",
+        "last_name": "Puyol",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "LONG",
+        "facial_hair": "SHADOW"
+      },
+      "shirt_number": 5,
+      "positions": [
+        "CB"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 6,
+        "shooting": 3,
+        "power": 7,
+        "control": 7,
+        "tackling": 8,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "JORDIALBA_255",
+      "team_id": "FCB",
+      "info": {
+        "first_name": "Jordi",
+        "last_name": "Alba",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 18,
+      "positions": [
+        "LB",
+        "LM"
+      ],
+      "stats": {
+        "speed": 9,
+        "passing": 7,
+        "shooting": 4,
+        "power": 5,
+        "control": 7,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 8
+      }
+    },
+    {
+      "id": "SERGIOBUSQUETS_256",
+      "team_id": "FCB",
+      "info": {
+        "first_name": "Sergio",
+        "last_name": "Busquets",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 16,
+      "positions": [
+        "DCM",
+        "CB"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 8,
+        "shooting": 4,
+        "power": 7,
+        "control": 8,
+        "tackling": 7,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "XAVIHERNANDEZ_257",
+      "team_id": "FCB",
+      "info": {
+        "first_name": "Xavi",
+        "last_name": "Hernandez",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 6,
+      "positions": [
+        "CM"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 10,
+        "shooting": 6,
+        "power": 5,
+        "control": 10,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "ANDRESINIESTA_258",
+      "team_id": "FCB",
+      "info": {
+        "first_name": "Andres",
+        "last_name": "Iniesta",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 8,
+      "positions": [
+        "ACM",
+        "CM"
+      ],
+      "stats": {
+        "speed": 8,
+        "passing": 9,
+        "shooting": 7,
+        "power": 5,
+        "control": 10,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 8
+      }
+    },
+    {
+      "id": "LIONELMESSI_259",
+      "team_id": "FCB",
+      "info": {
+        "first_name": "Lionel",
+        "last_name": "Messi",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 10,
+      "positions": [
+        "RM",
+        "SC",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 9,
+        "passing": 9,
+        "shooting": 10,
+        "power": 6,
+        "control": 10,
+        "tackling": 3,
+        "handling": 1,
+        "agility": 9
+      }
+    },
+    {
+      "id": "PEDRORODRIGUEZ_260",
+      "team_id": "FCB",
+      "info": {
+        "first_name": "Pedro",
+        "last_name": "Rodriguez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 17,
+      "positions": [
+        "RM",
+        "LM"
+      ],
+      "stats": {
+        "speed": 8,
+        "passing": 7,
+        "shooting": 7,
+        "power": 5,
+        "control": 7,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 7
+      }
+    },
+    {
+      "id": "ALEXISSANCHEZ_261",
+      "team_id": "FCB",
+      "info": {
+        "first_name": "Alexis",
+        "last_name": "Sanchez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 9,
+      "positions": [
+        "SC",
+        "RM"
+      ],
+      "stats": {
+        "speed": 8,
+        "passing": 7,
+        "shooting": 7,
+        "power": 6,
+        "control": 7,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 7
+      }
+    },
+    {
+      "id": "CESCFABREGAS_262",
+      "team_id": "FCB",
+      "info": {
+        "first_name": "Cesc",
+        "last_name": "Fabregas",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 4,
+      "positions": [
+        "ACM",
+        "SC"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 8,
+        "shooting": 6,
+        "power": 5,
+        "control": 8,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "DIEGOLOPEZ_263",
+      "team_id": "RMA",
+      "info": {
+        "first_name": "Diego",
+        "last_name": "Lopez",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 13,
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 6,
+        "shooting": 2,
+        "power": 6,
+        "control": 5,
+        "tackling": 3,
+        "handling": 8,
+        "agility": 6
+      }
+    },
+    {
+      "id": "DANIELCARVAJAL_264",
+      "team_id": "RMA",
+      "info": {
+        "first_name": "Daniel",
+        "last_name": "Carvajal",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 15,
+      "positions": [
+        "RB",
+        "RM"
+      ],
+      "stats": {
+        "speed": 8,
+        "passing": 7,
+        "shooting": 5,
+        "power": 6,
+        "control": 7,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 7
+      }
+    },
+    {
+      "id": "SERGIORAMOS_265",
+      "team_id": "RMA",
+      "info": {
+        "first_name": "Sergio",
+        "last_name": "Ramos",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "STUBBLE"
+      },
+      "shirt_number": 4,
+      "positions": [
+        "CB",
+        "RB"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 7,
+        "shooting": 5,
+        "power": 8,
+        "control": 7,
+        "tackling": 8,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "PEPELIMA_266",
+      "team_id": "RMA",
+      "info": {
+        "first_name": "Pepe",
+        "last_name": "Lima",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 3,
+      "positions": [
+        "CB"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 5,
+        "shooting": 4,
+        "power": 8,
+        "control": 6,
+        "tackling": 8,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "MARCELOVIEIRA_267",
+      "team_id": "RMA",
+      "info": {
+        "first_name": "Marcelo",
+        "last_name": "Vieira",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 12,
+      "positions": [
+        "LB",
+        "LM"
+      ],
+      "stats": {
+        "speed": 9,
+        "passing": 7,
+        "shooting": 5,
+        "power": 5,
+        "control": 7,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 8
+      }
+    },
+    {
+      "id": "XABIALONSO_268",
+      "team_id": "RMA",
+      "info": {
+        "first_name": "Xabi",
+        "last_name": "Alonso",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 14,
+      "positions": [
+        "DCM",
+        "CM"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 9,
+        "shooting": 6,
+        "power": 7,
+        "control": 8,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "LUKAMODRIC_269",
+      "team_id": "RMA",
+      "info": {
+        "first_name": "Luka",
+        "last_name": "Modric",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 19,
+      "positions": [
+        "CM",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 9,
+        "shooting": 6,
+        "power": 5,
+        "control": 9,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 7
+      }
+    },
+    {
+      "id": "ANGELDIMARIA_270",
+      "team_id": "RMA",
+      "info": {
+        "first_name": "Angel",
+        "last_name": "Di Maria",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 22,
+      "positions": [
+        "RM",
+        "LM",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 9,
+        "passing": 8,
+        "shooting": 6,
+        "power": 6,
+        "control": 8,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 8
+      }
+    },
+    {
+      "id": "GARETHBALE_271",
+      "team_id": "RMA",
+      "info": {
+        "first_name": "Gareth",
+        "last_name": "Bale",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 11,
+      "positions": [
+        "RM",
+        "LM",
+        "SC"
+      ],
+      "stats": {
+        "speed": 9,
+        "passing": 7,
+        "shooting": 8,
+        "power": 8,
+        "control": 8,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 8
+      }
+    },
+    {
+      "id": "KARIMBENZEMA_272",
+      "team_id": "RMA",
+      "info": {
+        "first_name": "Karim",
+        "last_name": "Benzema",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 9,
+      "positions": [
+        "SC",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 8,
+        "shooting": 8,
+        "power": 7,
+        "control": 8,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "CRISTIANORONALDO_273",
+      "team_id": "RMA",
+      "info": {
+        "first_name": "Cristiano",
+        "last_name": "Ronaldo",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 7,
+      "positions": [
+        "LM",
+        "SC",
+        "RM"
+      ],
+      "stats": {
+        "speed": 9,
+        "passing": 8,
+        "shooting": 9,
+        "power": 9,
+        "control": 9,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 9
+      }
+    },
+    {
+      "id": "ISCOALARCON_274",
+      "team_id": "RMA",
+      "info": {
+        "first_name": "Isco",
+        "last_name": "Alarcon",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 23,
+      "positions": [
+        "ACM",
+        "CM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 8,
+        "shooting": 6,
+        "power": 5,
+        "control": 8,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 7
+      }
+    },
+    {
+      "id": "ASIERILLARRAMENDI_275",
+      "team_id": "RMA",
+      "info": {
+        "first_name": "Asier",
+        "last_name": "Illarramendi",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 24,
+      "positions": [
+        "DCM",
+        "CM"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 7,
+        "shooting": 4,
+        "power": 5,
+        "control": 7,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "GORKAIRAIZOZ_276",
+      "team_id": "ATH",
+      "info": {
+        "first_name": "Gorka",
+        "last_name": "Iraizoz",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 1,
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 6,
+        "shooting": 2,
+        "power": 6,
+        "control": 5,
+        "tackling": 3,
+        "handling": 7,
+        "agility": 5
+      }
+    },
+    {
+      "id": "ANDONIIRAOLA_277",
+      "team_id": "ATH",
+      "info": {
+        "first_name": "Andoni",
+        "last_name": "Iraola",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 15,
+      "positions": [
+        "RB",
+        "RM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 6,
+        "shooting": 5,
+        "power": 6,
+        "control": 6,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "AYMERICLAPORTE_278",
+      "team_id": "ATH",
+      "info": {
+        "first_name": "Aymeric",
+        "last_name": "Laporte",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 4,
+      "positions": [
+        "CB",
+        "LB"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 6,
+        "shooting": 3,
+        "power": 7,
+        "control": 6,
+        "tackling": 7,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "CARLOSGURPEGI_279",
+      "team_id": "ATH",
+      "info": {
+        "first_name": "Carlos",
+        "last_name": "Gurpegi",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 6,
+      "positions": [
+        "CB",
+        "DCM"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 5,
+        "shooting": 3,
+        "power": 7,
+        "control": 6,
+        "tackling": 7,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "MIKELBALENCIAGA_280",
+      "team_id": "ATH",
+      "info": {
+        "first_name": "Mikel",
+        "last_name": "Balenciaga",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 24,
+      "positions": [
+        "LB"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 5,
+        "shooting": 3,
+        "power": 5,
+        "control": 5,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "ANDERITURRASPE_281",
+      "team_id": "ATH",
+      "info": {
+        "first_name": "Ander",
+        "last_name": "Iturraspe",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 16,
+      "positions": [
+        "DCM",
+        "CM"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 7,
+        "shooting": 4,
+        "power": 6,
+        "control": 7,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "MIKELSANJOSE_282",
+      "team_id": "ATH",
+      "info": {
+        "first_name": "Mikel",
+        "last_name": "San Jose",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 8,
+      "positions": [
+        "CM",
+        "DCM"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 6,
+        "shooting": 5,
+        "power": 7,
+        "control": 6,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "MARKELSUSAETA_283",
+      "team_id": "ATH",
+      "info": {
+        "first_name": "Markel",
+        "last_name": "Susaeta",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 14,
+      "positions": [
+        "RM",
+        "RM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 7,
+        "shooting": 5,
+        "power": 5,
+        "control": 7,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "IKERMUNIAIN_284",
+      "team_id": "ATH",
+      "info": {
+        "first_name": "Iker",
+        "last_name": "Muniain",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 27,
+      "positions": [
+        "ACM",
+        "LM"
+      ],
+      "stats": {
+        "speed": 8,
+        "passing": 7,
+        "shooting": 5,
+        "power": 5,
+        "control": 8,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 8
+      }
+    },
+    {
+      "id": "ARITZADURIZ_285",
+      "team_id": "ATH",
+      "info": {
+        "first_name": "Aritz",
+        "last_name": "Aduriz",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 20,
+      "positions": [
+        "SC"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 6,
+        "shooting": 8,
+        "power": 8,
+        "control": 7,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "INAKIWILLIAMS_286",
+      "team_id": "ATH",
+      "info": {
+        "first_name": "Inaki",
+        "last_name": "Williams",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 11,
+      "positions": [
+        "RM",
+        "SC"
+      ],
+      "stats": {
+        "speed": 9,
+        "passing": 6,
+        "shooting": 6,
+        "power": 6,
+        "control": 7,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 8
+      }
+    },
+    {
+      "id": "BETOGOMES_287",
+      "team_id": "SEV",
+      "info": {
+        "first_name": "Beto",
+        "last_name": "Gomes",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 13,
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 6,
+        "shooting": 2,
+        "power": 6,
+        "control": 5,
+        "tackling": 3,
+        "handling": 7,
+        "agility": 6
+      }
+    },
+    {
+      "id": "COKEANDUJAR_288",
+      "team_id": "SEV",
+      "info": {
+        "first_name": "Coke",
+        "last_name": "Andujar",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 23,
+      "positions": [
+        "RB",
+        "RM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 6,
+        "shooting": 4,
+        "power": 6,
+        "control": 6,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "NICOLASPAREJA_289",
+      "team_id": "SEV",
+      "info": {
+        "first_name": "Nicolas",
+        "last_name": "Pareja",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 24,
+      "positions": [
+        "CB"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 6,
+        "shooting": 3,
+        "power": 7,
+        "control": 6,
+        "tackling": 7,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "DANIELCARRICO_290",
+      "team_id": "SEV",
+      "info": {
+        "first_name": "Daniel",
+        "last_name": "Carrico",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 4,
+      "positions": [
+        "CB"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 5,
+        "shooting": 3,
+        "power": 6,
+        "control": 6,
+        "tackling": 7,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "ALBERTOMORENO_291",
+      "team_id": "SEV",
+      "info": {
+        "first_name": "Alberto",
+        "last_name": "Moreno",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 18,
+      "positions": [
+        "LB",
+        "LM"
+      ],
+      "stats": {
+        "speed": 9,
+        "passing": 6,
+        "shooting": 4,
+        "power": 5,
+        "control": 6,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 8
+      }
+    },
+    {
+      "id": "IVANRAKITIC_292",
+      "team_id": "SEV",
+      "info": {
+        "first_name": "Ivan",
+        "last_name": "Rakitic",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 11,
+      "positions": [
+        "ACM",
+        "CM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 9,
+        "shooting": 7,
+        "power": 6,
+        "control": 9,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 7
+      }
+    },
+    {
+      "id": "VITOLOGARCIA_293",
+      "team_id": "SEV",
+      "info": {
+        "first_name": "Vitolo",
+        "last_name": "Garcia",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 7,
+      "positions": [
+        "RM",
+        "LM"
+      ],
+      "stats": {
+        "speed": 8,
+        "passing": 6,
+        "shooting": 5,
+        "power": 5,
+        "control": 7,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 7
+      }
+    },
+    {
+      "id": "STEPHANEMBIA_294",
+      "team_id": "SEV",
+      "info": {
+        "first_name": "Stephane",
+        "last_name": "Mbia",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 17,
+      "positions": [
+        "DCM",
+        "CB"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 6,
+        "shooting": 4,
+        "power": 8,
+        "control": 6,
+        "tackling": 7,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "JOSEANTONIOREYES_295",
+      "team_id": "SEV",
+      "info": {
+        "first_name": "Jose",
+        "last_name": "Antonio Reyes",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 16,
+      "positions": [
+        "LM",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 7,
+        "shooting": 6,
+        "power": 5,
+        "control": 7,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "KEVINGAMEIRO_296",
+      "team_id": "SEV",
+      "info": {
+        "first_name": "Kevin",
+        "last_name": "Gameiro",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 9,
+      "positions": [
+        "SC",
+        "RM"
+      ],
+      "stats": {
+        "speed": 9,
+        "passing": 6,
+        "shooting": 7,
+        "power": 5,
+        "control": 7,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 8
+      }
+    },
+    {
+      "id": "CARLOSBACCA_297",
+      "team_id": "SEV",
+      "info": {
+        "first_name": "Carlos",
+        "last_name": "Bacca",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 19,
+      "positions": [
+        "SC"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 5,
+        "shooting": 8,
+        "power": 7,
+        "control": 7,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "SERGIOASENJO_298",
+      "team_id": "VIL",
+      "info": {
+        "first_name": "Sergio",
+        "last_name": "Asenjo",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 1,
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 6,
+        "shooting": 2,
+        "power": 6,
+        "control": 5,
+        "tackling": 3,
+        "handling": 7,
+        "agility": 6
+      }
+    },
+    {
+      "id": "MARIOGASPAR_299",
+      "team_id": "VIL",
+      "info": {
+        "first_name": "Mario",
+        "last_name": "Gaspar",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 2,
+      "positions": [
+        "RB",
+        "CB"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 6,
+        "shooting": 4,
+        "power": 6,
+        "control": 6,
+        "tackling": 7,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "ERICBAILLY_300",
+      "team_id": "VIL",
+      "info": {
+        "first_name": "Eric",
+        "last_name": "Bailly",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 6,
+      "positions": [
+        "CB"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 5,
+        "shooting": 3,
+        "power": 7,
+        "control": 6,
+        "tackling": 7,
+        "handling": 1,
+        "agility": 7
+      }
+    },
+    {
+      "id": "VICTORRUIZ_301",
+      "team_id": "VIL",
+      "info": {
+        "first_name": "Victor",
+        "last_name": "Ruiz",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 4,
+      "positions": [
+        "CB"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 6,
+        "shooting": 3,
+        "power": 7,
+        "control": 6,
+        "tackling": 7,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "JAUMECOSTA_302",
+      "team_id": "VIL",
+      "info": {
+        "first_name": "Jaume",
+        "last_name": "Costa",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 11,
+      "positions": [
+        "LB",
+        "LM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 6,
+        "shooting": 4,
+        "power": 5,
+        "control": 6,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "BRUNOSORIANO_303",
+      "team_id": "VIL",
+      "info": {
+        "first_name": "Bruno",
+        "last_name": "Soriano",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 21,
+      "positions": [
+        "DCM",
+        "CM"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 8,
+        "shooting": 5,
+        "power": 7,
+        "control": 8,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "MANUTRIGUEROS_304",
+      "team_id": "VIL",
+      "info": {
+        "first_name": "Manu",
+        "last_name": "Trigueros",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 14,
+      "positions": [
+        "CM",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 7,
+        "shooting": 6,
+        "power": 5,
+        "control": 8,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 7
+      }
+    },
+    {
+      "id": "JONATHANDOSSANTOS_305",
+      "team_id": "VIL",
+      "info": {
+        "first_name": "Jonathan",
+        "last_name": "dos Santos",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 8,
+      "positions": [
+        "CM",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 7,
+        "shooting": 5,
+        "power": 5,
+        "control": 7,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 7
+      }
+    },
+    {
+      "id": "GIOVANIDOSSANTOS_306",
+      "team_id": "VIL",
+      "info": {
+        "first_name": "Giovani",
+        "last_name": "dos Santos",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 17,
+      "positions": [
+        "ACM",
+        "RM"
+      ],
+      "stats": {
+        "speed": 8,
+        "passing": 7,
+        "shooting": 6,
+        "power": 5,
+        "control": 7,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 7
+      }
+    },
+    {
+      "id": "IKECHUKWUUCHE_307",
+      "team_id": "VIL",
+      "info": {
+        "first_name": "Ikechukwu",
+        "last_name": "Uche",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 9,
+      "positions": [
+        "SC"
+      ],
+      "stats": {
+        "speed": 8,
+        "passing": 5,
+        "shooting": 7,
+        "power": 6,
+        "control": 6,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 7
+      }
+    },
+    {
+      "id": "LUCIANOVIETTO_308",
+      "team_id": "VIL",
+      "info": {
+        "first_name": "Luciano",
+        "last_name": "Vietto",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 10,
+      "positions": [
+        "SC",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 7,
+        "shooting": 7,
+        "power": 5,
+        "control": 7,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "ENAUTZUBIKARAI_309",
+      "team_id": "RSO",
+      "info": {
+        "first_name": "Enaut",
+        "last_name": "Zubikarai",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 1,
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 6,
+        "shooting": 2,
+        "power": 6,
+        "control": 5,
+        "tackling": 3,
+        "handling": 7,
+        "agility": 5
+      }
+    },
+    {
+      "id": "CARLOSMARTINEZ_310",
+      "team_id": "RSO",
+      "info": {
+        "first_name": "Carlos",
+        "last_name": "Martinez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 2,
+      "positions": [
+        "RB"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 5,
+        "shooting": 4,
+        "power": 6,
+        "control": 6,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "INIGOMARTINEZ_311",
+      "team_id": "RSO",
+      "info": {
+        "first_name": "Inigo",
+        "last_name": "Martinez",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 6,
+      "positions": [
+        "CB"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 6,
+        "shooting": 4,
+        "power": 7,
+        "control": 7,
+        "tackling": 8,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "MIKELGONZALEZ_312",
+      "team_id": "RSO",
+      "info": {
+        "first_name": "Mikel",
+        "last_name": "Gonzalez",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 3,
+      "positions": [
+        "CB"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 5,
+        "shooting": 3,
+        "power": 7,
+        "control": 6,
+        "tackling": 7,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "ALBERTODELABELLA_313",
+      "team_id": "RSO",
+      "info": {
+        "first_name": "Alberto",
+        "last_name": "De la Bella",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 15,
+      "positions": [
+        "LB"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 5,
+        "shooting": 3,
+        "power": 5,
+        "control": 6,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "ASIERILLARRAMENDI_314",
+      "team_id": "RSO",
+      "info": {
+        "first_name": "Asier",
+        "last_name": "Illarramendi",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 4,
+      "positions": [
+        "DCM",
+        "CM"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 8,
+        "shooting": 4,
+        "power": 6,
+        "control": 8,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "DAVIDZURUTUZA_315",
+      "team_id": "RSO",
+      "info": {
+        "first_name": "David",
+        "last_name": "Zurutuza",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 17,
+      "positions": [
+        "CM",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 7,
+        "shooting": 5,
+        "power": 5,
+        "control": 7,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "SERGIOCANALES_316",
+      "team_id": "RSO",
+      "info": {
+        "first_name": "Sergio",
+        "last_name": "Canales",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 21,
+      "positions": [
+        "ACM",
+        "CM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 7,
+        "shooting": 5,
+        "power": 5,
+        "control": 7,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 7
+      }
+    },
+    {
+      "id": "ANTOINEGRIEZMANN_317",
+      "team_id": "RSO",
+      "info": {
+        "first_name": "Antoine",
+        "last_name": "Griezmann",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 7,
+      "positions": [
+        "LM",
+        "RM",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 9,
+        "passing": 7,
+        "shooting": 7,
+        "power": 5,
+        "control": 8,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 8
+      }
+    },
+    {
+      "id": "CARLOSVELA_318",
+      "team_id": "RSO",
+      "info": {
+        "first_name": "Carlos",
+        "last_name": "Vela",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 11,
+      "positions": [
+        "RM",
+        "SC"
+      ],
+      "stats": {
+        "speed": 8,
+        "passing": 7,
+        "shooting": 7,
+        "power": 5,
+        "control": 7,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 7
+      }
+    },
+    {
+      "id": "HARISSEFEROVIC_319",
+      "team_id": "RSO",
+      "info": {
+        "first_name": "Haris",
+        "last_name": "Seferovic",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 9,
+      "positions": [
+        "SC"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 5,
+        "shooting": 7,
+        "power": 7,
+        "control": 6,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "DIEGOALVES_320",
+      "team_id": "VAL",
+      "info": {
+        "first_name": "Diego",
+        "last_name": "Alves",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 1,
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 6,
+        "shooting": 2,
+        "power": 6,
+        "control": 5,
+        "tackling": 3,
+        "handling": 8,
+        "agility": 6
+      }
+    },
+    {
+      "id": "ANTONIOBARRAGAN_321",
+      "team_id": "VAL",
+      "info": {
+        "first_name": "Antonio",
+        "last_name": "Barragan",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 19,
+      "positions": [
+        "RB"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 6,
+        "shooting": 4,
+        "power": 6,
+        "control": 6,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "JEREMYMATHIEU_322",
+      "team_id": "VAL",
+      "info": {
+        "first_name": "Jeremy",
+        "last_name": "Mathieu",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 22,
+      "positions": [
+        "CB",
+        "LB"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 6,
+        "shooting": 3,
+        "power": 7,
+        "control": 6,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "NICOLASOTAMENDI_323",
+      "team_id": "VAL",
+      "info": {
+        "first_name": "Nicolas",
+        "last_name": "Otamendi",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 24,
+      "positions": [
+        "CB"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 6,
+        "shooting": 4,
+        "power": 7,
+        "control": 7,
+        "tackling": 8,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "JOSEGAYA_324",
+      "team_id": "VAL",
+      "info": {
+        "first_name": "Jose",
+        "last_name": "Gaya",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 5,
+      "positions": [
+        "LB",
+        "LM"
+      ],
+      "stats": {
+        "speed": 8,
+        "passing": 6,
+        "shooting": 4,
+        "power": 5,
+        "control": 6,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 7
+      }
+    },
+    {
+      "id": "DANIPAREJO_325",
+      "team_id": "VAL",
+      "info": {
+        "first_name": "Dani",
+        "last_name": "Parejo",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 8,
+      "positions": [
+        "CM",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 8,
+        "shooting": 7,
+        "power": 7,
+        "control": 8,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "JAVIFUEGO_326",
+      "team_id": "VAL",
+      "info": {
+        "first_name": "Javi",
+        "last_name": "Fuego",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 6,
+      "positions": [
+        "DCM"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 6,
+        "shooting": 4,
+        "power": 6,
+        "control": 6,
+        "tackling": 7,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "SOFIANEFEGHOULI_327",
+      "team_id": "VAL",
+      "info": {
+        "first_name": "Sofiane",
+        "last_name": "Feghouli",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 7,
+      "positions": [
+        "RM",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 8,
+        "passing": 6,
+        "shooting": 6,
+        "power": 6,
+        "control": 7,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 7
+      }
+    },
+    {
+      "id": "PABLOPIATTI_328",
+      "team_id": "VAL",
+      "info": {
+        "first_name": "Pablo",
+        "last_name": "Piatti",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 10,
+      "positions": [
+        "LM",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 8,
+        "passing": 6,
+        "shooting": 5,
+        "power": 5,
+        "control": 7,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 7
+      }
+    },
+    {
+      "id": "PACOALCACER_329",
+      "team_id": "VAL",
+      "info": {
+        "first_name": "Paco",
+        "last_name": "Alcacer",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 9,
+      "positions": [
+        "SC"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 6,
+        "shooting": 7,
+        "power": 5,
+        "control": 7,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "JONASGONZAGA_330",
+      "team_id": "VAL",
+      "info": {
+        "first_name": "Jonas",
+        "last_name": "Gonzaga",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 11,
+      "positions": [
+        "SC",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 7,
+        "shooting": 7,
+        "power": 6,
+        "control": 7,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "YOELRODRIGUEZ_331",
+      "team_id": "CEL",
+      "info": {
+        "first_name": "Yoel",
+        "last_name": "Rodriguez",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 1,
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 6,
+        "shooting": 2,
+        "power": 6,
+        "control": 5,
+        "tackling": 3,
+        "handling": 7,
+        "agility": 5
+      }
+    },
+    {
+      "id": "HUGOMALLO_332",
+      "team_id": "CEL",
+      "info": {
+        "first_name": "Hugo",
+        "last_name": "Mallo",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 2,
+      "positions": [
+        "RB",
+        "RM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 6,
+        "shooting": 4,
+        "power": 6,
+        "control": 6,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "GUSTAVOCABRAL_333",
+      "team_id": "CEL",
+      "info": {
+        "first_name": "Gustavo",
+        "last_name": "Cabral",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 24,
+      "positions": [
+        "CB"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 5,
+        "shooting": 3,
+        "power": 7,
+        "control": 6,
+        "tackling": 7,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "DAVIDCOSTAS_334",
+      "team_id": "CEL",
+      "info": {
+        "first_name": "David",
+        "last_name": "Costas",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 4,
+      "positions": [
+        "CB"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 5,
+        "shooting": 3,
+        "power": 6,
+        "control": 5,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "JONNYOTTO_335",
+      "team_id": "CEL",
+      "info": {
+        "first_name": "Jonny",
+        "last_name": "Otto",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 15,
+      "positions": [
+        "LB",
+        "LM"
+      ],
+      "stats": {
+        "speed": 8,
+        "passing": 6,
+        "shooting": 4,
+        "power": 5,
+        "control": 6,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 7
+      }
+    },
+    {
+      "id": "AUGUSTOFERNANDEZ_336",
+      "team_id": "CEL",
+      "info": {
+        "first_name": "Augusto",
+        "last_name": "Fernandez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 8,
+      "positions": [
+        "CM",
+        "DCM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 6,
+        "shooting": 4,
+        "power": 6,
+        "control": 6,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "ALEXLOPEZ_337",
+      "team_id": "CEL",
+      "info": {
+        "first_name": "Alex",
+        "last_name": "Lopez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 6,
+      "positions": [
+        "CM",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 7,
+        "shooting": 5,
+        "power": 6,
+        "control": 7,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "NOLITOGALDO_338",
+      "team_id": "CEL",
+      "info": {
+        "first_name": "Nolito",
+        "last_name": "Galdo",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 10,
+      "positions": [
+        "LM",
+        "ACM",
+        "SC"
+      ],
+      "stats": {
+        "speed": 8,
+        "passing": 8,
+        "shooting": 7,
+        "power": 5,
+        "control": 8,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 7
+      }
+    },
+    {
+      "id": "FABIANORELLANA_339",
+      "team_id": "CEL",
+      "info": {
+        "first_name": "Fabian",
+        "last_name": "Orellana",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 7,
+      "positions": [
+        "RM",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 8,
+        "passing": 7,
+        "shooting": 6,
+        "power": 5,
+        "control": 7,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 7
+      }
+    },
+    {
+      "id": "CHARLESDIAS_340",
+      "team_id": "CEL",
+      "info": {
+        "first_name": "Charles",
+        "last_name": "Dias",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 9,
+      "positions": [
+        "SC"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 5,
+        "shooting": 7,
+        "power": 7,
+        "control": 6,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "RAFINHAALCANTARA_341",
+      "team_id": "CEL",
+      "info": {
+        "first_name": "Rafinha",
+        "last_name": "Alcantara",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 11,
+      "positions": [
+        "ACM",
+        "CM"
+      ],
+      "stats": {
+        "speed": 8,
+        "passing": 7,
+        "shooting": 6,
+        "power": 5,
+        "control": 8,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 8
+      }
+    },
+    {
+      "id": "KEYLORNAVAS_342",
+      "team_id": "LEV",
+      "info": {
+        "first_name": "Keylor",
+        "last_name": "Navas",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 1,
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 7,
+        "shooting": 2,
+        "power": 6,
+        "control": 5,
+        "tackling": 3,
+        "handling": 9,
+        "agility": 7
+      }
+    },
+    {
+      "id": "JUANBERNAT_343",
+      "team_id": "LEV",
+      "info": {
+        "first_name": "Juan",
+        "last_name": "Bernat",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 19,
+      "positions": [
+        "RB",
+        "LB"
+      ],
+      "stats": {
+        "speed": 8,
+        "passing": 6,
+        "shooting": 4,
+        "power": 5,
+        "control": 6,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 7
+      }
+    },
+    {
+      "id": "DAVIDNAVARRO_344",
+      "team_id": "LEV",
+      "info": {
+        "first_name": "David",
+        "last_name": "Navarro",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 5,
+      "positions": [
+        "CB"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 5,
+        "shooting": 3,
+        "power": 6,
+        "control": 6,
+        "tackling": 7,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "CARLESPINTO_345",
+      "team_id": "LEV",
+      "info": {
+        "first_name": "Carles",
+        "last_name": "Pinto",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 15,
+      "positions": [
+        "CB"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 5,
+        "shooting": 3,
+        "power": 6,
+        "control": 5,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "PEDROLOPEZ_346",
+      "team_id": "LEV",
+      "info": {
+        "first_name": "Pedro",
+        "last_name": "Lopez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 2,
+      "positions": [
+        "LB"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 5,
+        "shooting": 4,
+        "power": 5,
+        "control": 5,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "PAPEDIOP_347",
+      "team_id": "LEV",
+      "info": {
+        "first_name": "Pape",
+        "last_name": "Diop",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 6,
+      "positions": [
+        "DCM",
+        "CM"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 6,
+        "shooting": 4,
+        "power": 8,
+        "control": 6,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "JOSECAMPANA_348",
+      "team_id": "LEV",
+      "info": {
+        "first_name": "Jose",
+        "last_name": "Campana",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 8,
+      "positions": [
+        "CM",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 7,
+        "shooting": 5,
+        "power": 5,
+        "control": 7,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "VICTORCASADESUS_349",
+      "team_id": "LEV",
+      "info": {
+        "first_name": "Victor",
+        "last_name": "Casadesus",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 7,
+      "positions": [
+        "ACM",
+        "LM"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 6,
+        "shooting": 6,
+        "power": 5,
+        "control": 6,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "RUBENGARCIA_350",
+      "team_id": "LEV",
+      "info": {
+        "first_name": "Ruben",
+        "last_name": "Garcia",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 11,
+      "positions": [
+        "LM",
+        "RM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 6,
+        "shooting": 5,
+        "power": 5,
+        "control": 6,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "DAVIDBARRAL_351",
+      "team_id": "LEV",
+      "info": {
+        "first_name": "David",
+        "last_name": "Barral",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 9,
+      "positions": [
+        "SC"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 5,
+        "shooting": 7,
+        "power": 7,
+        "control": 6,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "PAPABABACAR_352",
+      "team_id": "LEV",
+      "info": {
+        "first_name": "Papa",
+        "last_name": "Babacar",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 10,
+      "positions": [
+        "SC",
+        "RM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 5,
+        "shooting": 6,
+        "power": 6,
+        "control": 6,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "WILLYCABALLERO_353",
+      "team_id": "MAL",
+      "info": {
+        "first_name": "Willy",
+        "last_name": "Caballero",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 13,
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 6,
+        "shooting": 2,
+        "power": 6,
+        "control": 5,
+        "tackling": 3,
+        "handling": 8,
+        "agility": 6
+      }
+    },
+    {
+      "id": "JESUSGAMEZ_354",
+      "team_id": "MAL",
+      "info": {
+        "first_name": "Jesus",
+        "last_name": "Gamez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 2,
+      "positions": [
+        "RB"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 6,
+        "shooting": 4,
+        "power": 6,
+        "control": 6,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "WELIGTONOLIVEIRA_355",
+      "team_id": "MAL",
+      "info": {
+        "first_name": "Weligton",
+        "last_name": "Oliveira",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 5,
+      "positions": [
+        "CB"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 5,
+        "shooting": 3,
+        "power": 7,
+        "control": 6,
+        "tackling": 7,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "SERGIOSANCHEZ_356",
+      "team_id": "MAL",
+      "info": {
+        "first_name": "Sergio",
+        "last_name": "Sanchez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 3,
+      "positions": [
+        "CB",
+        "RB"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 5,
+        "shooting": 3,
+        "power": 6,
+        "control": 6,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "ANTONIOLUNA_357",
+      "team_id": "MAL",
+      "info": {
+        "first_name": "Antonio",
+        "last_name": "Luna",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 15,
+      "positions": [
+        "LB"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 5,
+        "shooting": 3,
+        "power": 5,
+        "control": 5,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "IGNACIOCAMACHO_358",
+      "team_id": "MAL",
+      "info": {
+        "first_name": "Ignacio",
+        "last_name": "Camacho",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 6,
+      "positions": [
+        "DCM",
+        "CM"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 6,
+        "shooting": 4,
+        "power": 7,
+        "control": 6,
+        "tackling": 7,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "PEDROTROSCA_359",
+      "team_id": "MAL",
+      "info": {
+        "first_name": "Pedro",
+        "last_name": "Trosca",
+        "skin": 2,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 8,
+      "positions": [
+        "CM",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 6,
+        "shooting": 5,
+        "power": 5,
+        "control": 6,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "SAMUELGARCIA_360",
+      "team_id": "MAL",
+      "info": {
+        "first_name": "Samuel",
+        "last_name": "Garcia",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 7,
+      "positions": [
+        "RM",
+        "RM"
+      ],
+      "stats": {
+        "speed": 8,
+        "passing": 5,
+        "shooting": 5,
+        "power": 5,
+        "control": 6,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 7
+      }
+    },
+    {
+      "id": "JUANMILOPEZ_361",
+      "team_id": "MAL",
+      "info": {
+        "first_name": "Juanmi",
+        "last_name": "Lopez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 10,
+      "positions": [
+        "LM",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 8,
+        "passing": 6,
+        "shooting": 5,
+        "power": 5,
+        "control": 7,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 8
+      }
+    },
+    {
+      "id": "ROQUESANTACRUZ_362",
+      "team_id": "MAL",
+      "info": {
+        "first_name": "Roque",
+        "last_name": "Santa Cruz",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 9,
+      "positions": [
+        "SC"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 6,
+        "shooting": 7,
+        "power": 7,
+        "control": 6,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "NORDINAMRABAT_363",
+      "team_id": "MAL",
+      "info": {
+        "first_name": "Nordin",
+        "last_name": "Amrabat",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 11,
+      "positions": [
+        "RM",
+        "SC"
+      ],
+      "stats": {
+        "speed": 8,
+        "passing": 5,
+        "shooting": 5,
+        "power": 6,
+        "control": 6,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 7
+      }
+    },
+    {
+      "id": "RUBENMARTINEZ_364",
+      "team_id": "RAY",
+      "info": {
+        "first_name": "Ruben",
+        "last_name": "Martinez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 1,
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 6,
+        "shooting": 2,
+        "power": 6,
+        "control": 5,
+        "tackling": 3,
+        "handling": 7,
+        "agility": 5
+      }
+    },
+    {
+      "id": "TITOGOMEZ_365",
+      "team_id": "RAY",
+      "info": {
+        "first_name": "Tito",
+        "last_name": "Gomez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 2,
+      "positions": [
+        "RB",
+        "RM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 6,
+        "shooting": 4,
+        "power": 5,
+        "control": 6,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "ANTONIOAMAYA_366",
+      "team_id": "RAY",
+      "info": {
+        "first_name": "Antonio",
+        "last_name": "Amaya",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 5,
+      "positions": [
+        "CB"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 5,
+        "shooting": 3,
+        "power": 7,
+        "control": 5,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "ALEJANDROGALVEZ_367",
+      "team_id": "RAY",
+      "info": {
+        "first_name": "Alejandro",
+        "last_name": "Galvez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 24,
+      "positions": [
+        "CB"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 5,
+        "shooting": 3,
+        "power": 7,
+        "control": 6,
+        "tackling": 7,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "JOSECASADO_368",
+      "team_id": "RAY",
+      "info": {
+        "first_name": "Jose",
+        "last_name": "Casado",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 15,
+      "positions": [
+        "LB"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 5,
+        "shooting": 3,
+        "power": 5,
+        "control": 5,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "ROBERTOTRASHORRAS_369",
+      "team_id": "RAY",
+      "info": {
+        "first_name": "Roberto",
+        "last_name": "Trashorras",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 8,
+      "positions": [
+        "ACM",
+        "CM"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 8,
+        "shooting": 5,
+        "power": 5,
+        "control": 8,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "ADRIANGONZALEZ_370",
+      "team_id": "RAY",
+      "info": {
+        "first_name": "Adrian",
+        "last_name": "Gonzalez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 6,
+      "positions": [
+        "CM",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 7,
+        "shooting": 5,
+        "power": 5,
+        "control": 7,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "ALBERTOBUENO_371",
+      "team_id": "RAY",
+      "info": {
+        "first_name": "Alberto",
+        "last_name": "Bueno",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 10,
+      "positions": [
+        "LM",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 7,
+        "shooting": 6,
+        "power": 5,
+        "control": 7,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "JOAQUINLARRIVEY_372",
+      "team_id": "RAY",
+      "info": {
+        "first_name": "Joaquin",
+        "last_name": "Larrivey",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 9,
+      "positions": [
+        "SC"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 5,
+        "shooting": 7,
+        "power": 7,
+        "control": 6,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "IAGOFALQUE_373",
+      "team_id": "RAY",
+      "info": {
+        "first_name": "Iago",
+        "last_name": "Falque",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 17,
+      "positions": [
+        "RM",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 8,
+        "passing": 7,
+        "shooting": 6,
+        "power": 5,
+        "control": 7,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 7
+      }
+    },
+    {
+      "id": "NERYCASTILLO_374",
+      "team_id": "RAY",
+      "info": {
+        "first_name": "Nery",
+        "last_name": "Castillo",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 11,
+      "positions": [
+        "SC",
+        "LM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 5,
+        "shooting": 6,
+        "power": 5,
+        "control": 6,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "MOYAGARCIA_375",
+      "team_id": "GET",
+      "info": {
+        "first_name": "Moya",
+        "last_name": "Garcia",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 13,
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 6,
+        "shooting": 2,
+        "power": 6,
+        "control": 5,
+        "tackling": 3,
+        "handling": 7,
+        "agility": 6
+      }
+    },
+    {
+      "id": "JUANVALERA_376",
+      "team_id": "GET",
+      "info": {
+        "first_name": "Juan",
+        "last_name": "Valera",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 20,
+      "positions": [
+        "RB"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 5,
+        "shooting": 4,
+        "power": 6,
+        "control": 6,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "ALEXISRUANO_377",
+      "team_id": "GET",
+      "info": {
+        "first_name": "Alexis",
+        "last_name": "Ruano",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 2,
+      "positions": [
+        "CB"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 5,
+        "shooting": 3,
+        "power": 7,
+        "control": 6,
+        "tackling": 7,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "LICABORDIGNON_378",
+      "team_id": "GET",
+      "info": {
+        "first_name": "Lica",
+        "last_name": "Bordignon",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 4,
+      "positions": [
+        "CB"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 5,
+        "shooting": 3,
+        "power": 7,
+        "control": 5,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "ESCUDEROGARCIA_379",
+      "team_id": "GET",
+      "info": {
+        "first_name": "Escudero",
+        "last_name": "Garcia",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 3,
+      "positions": [
+        "LB",
+        "LM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 6,
+        "shooting": 4,
+        "power": 5,
+        "control": 6,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "BORJAFERNANDEZ_380",
+      "team_id": "GET",
+      "info": {
+        "first_name": "Borja",
+        "last_name": "Fernandez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 6,
+      "positions": [
+        "DCM"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 6,
+        "shooting": 4,
+        "power": 7,
+        "control": 6,
+        "tackling": 7,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "PEDROLEON_381",
+      "team_id": "GET",
+      "info": {
+        "first_name": "Pedro",
+        "last_name": "Leon",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 21,
+      "positions": [
+        "RM",
+        "RM",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 7,
+        "shooting": 6,
+        "power": 5,
+        "control": 7,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "DIEGOCASTRO_382",
+      "team_id": "GET",
+      "info": {
+        "first_name": "Diego",
+        "last_name": "Castro",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 8,
+      "positions": [
+        "CM",
+        "LM"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 7,
+        "shooting": 5,
+        "power": 5,
+        "control": 7,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "PABLOSARABIA_383",
+      "team_id": "GET",
+      "info": {
+        "first_name": "Pablo",
+        "last_name": "Sarabia",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 10,
+      "positions": [
+        "ACM",
+        "LM",
+        "RM"
+      ],
+      "stats": {
+        "speed": 8,
+        "passing": 7,
+        "shooting": 6,
+        "power": 5,
+        "control": 7,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 7
+      }
+    },
+    {
+      "id": "ADRIANCOLUNGA_384",
+      "team_id": "GET",
+      "info": {
+        "first_name": "Adrian",
+        "last_name": "Colunga",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 9,
+      "positions": [
+        "SC"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 5,
+        "shooting": 6,
+        "power": 6,
+        "control": 6,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "CIPRIANMARICA_385",
+      "team_id": "GET",
+      "info": {
+        "first_name": "Ciprian",
+        "last_name": "Marica",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 11,
+      "positions": [
+        "SC"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 5,
+        "shooting": 6,
+        "power": 7,
+        "control": 6,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "KIKOCASILLA_386",
+      "team_id": "ESP",
+      "info": {
+        "first_name": "Kiko",
+        "last_name": "Casilla",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 1,
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 6,
+        "shooting": 2,
+        "power": 6,
+        "control": 5,
+        "tackling": 3,
+        "handling": 7,
+        "agility": 6
+      }
+    },
+    {
+      "id": "JAVILOPEZ_387",
+      "team_id": "ESP",
+      "info": {
+        "first_name": "Javi",
+        "last_name": "Lopez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 16,
+      "positions": [
+        "RB"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 5,
+        "shooting": 4,
+        "power": 6,
+        "control": 6,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "HECTORMORENO_388",
+      "team_id": "ESP",
+      "info": {
+        "first_name": "Hector",
+        "last_name": "Moreno",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 15,
+      "positions": [
+        "CB"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 5,
+        "shooting": 3,
+        "power": 7,
+        "control": 6,
+        "tackling": 7,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "RAULRODRIGUEZ_389",
+      "team_id": "ESP",
+      "info": {
+        "first_name": "Raul",
+        "last_name": "Rodriguez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 4,
+      "positions": [
+        "CB"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 5,
+        "shooting": 3,
+        "power": 6,
+        "control": 5,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "DIDACVILA_390",
+      "team_id": "ESP",
+      "info": {
+        "first_name": "Didac",
+        "last_name": "Vila",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 3,
+      "positions": [
+        "LB",
+        "LM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 6,
+        "shooting": 4,
+        "power": 5,
+        "control": 6,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "DAVIDLOPEZ_391",
+      "team_id": "ESP",
+      "info": {
+        "first_name": "David",
+        "last_name": "Lopez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 8,
+      "positions": [
+        "CM",
+        "DCM"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 7,
+        "shooting": 5,
+        "power": 6,
+        "control": 7,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "JOSECANALES_392",
+      "team_id": "ESP",
+      "info": {
+        "first_name": "Jose",
+        "last_name": "Canales",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 6,
+      "positions": [
+        "DCM",
+        "CM"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 7,
+        "shooting": 4,
+        "power": 6,
+        "control": 6,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "SERGIOGARCIA_393",
+      "team_id": "ESP",
+      "info": {
+        "first_name": "Sergio",
+        "last_name": "Garcia",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 7,
+      "positions": [
+        "SC",
+        "RM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 6,
+        "shooting": 7,
+        "power": 6,
+        "control": 7,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "CHRISTIANSTUANI_394",
+      "team_id": "ESP",
+      "info": {
+        "first_name": "Christian",
+        "last_name": "Stuani",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 22,
+      "positions": [
+        "SC",
+        "CB"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 5,
+        "shooting": 7,
+        "power": 7,
+        "control": 6,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "FELIPECAICEDO_395",
+      "team_id": "ESP",
+      "info": {
+        "first_name": "Felipe",
+        "last_name": "Caicedo",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 9,
+      "positions": [
+        "SC"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 5,
+        "shooting": 7,
+        "power": 8,
+        "control": 6,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "VICTORSANCHEZ_396",
+      "team_id": "ESP",
+      "info": {
+        "first_name": "Victor",
+        "last_name": "Sanchez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 18,
+      "positions": [
+        "CM",
+        "RB"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 6,
+        "shooting": 4,
+        "power": 6,
+        "control": 6,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "TOÑOMARTINEZ_397",
+      "team_id": "ELC",
+      "info": {
+        "first_name": "Toño",
+        "last_name": "Martinez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 1,
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 6,
+        "shooting": 2,
+        "power": 6,
+        "control": 5,
+        "tackling": 3,
+        "handling": 7,
+        "agility": 5
+      }
+    },
+    {
+      "id": "DAMIANSUAREZ_398",
+      "team_id": "ELC",
+      "info": {
+        "first_name": "Damian",
+        "last_name": "Suarez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 19,
+      "positions": [
+        "RB"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 5,
+        "shooting": 4,
+        "power": 5,
+        "control": 6,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "EDUALBACAR_399",
+      "team_id": "ELC",
+      "info": {
+        "first_name": "Edu",
+        "last_name": "Albacar",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 15,
+      "positions": [
+        "CB"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 5,
+        "shooting": 3,
+        "power": 6,
+        "control": 5,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "PELELOZANO_400",
+      "team_id": "ELC",
+      "info": {
+        "first_name": "Pele",
+        "last_name": "Lozano",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 4,
+      "positions": [
+        "CB",
+        "LB"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 5,
+        "shooting": 3,
+        "power": 7,
+        "control": 5,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "FERRANCOROMINAS_401",
+      "team_id": "ELC",
+      "info": {
+        "first_name": "Ferran",
+        "last_name": "Corominas",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 3,
+      "positions": [
+        "LB",
+        "LM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 5,
+        "shooting": 4,
+        "power": 5,
+        "control": 6,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "JOSEAGUILAR_402",
+      "team_id": "ELC",
+      "info": {
+        "first_name": "Jose",
+        "last_name": "Aguilar",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 6,
+      "positions": [
+        "DCM",
+        "CB"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 5,
+        "shooting": 4,
+        "power": 6,
+        "control": 5,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "MANUAGUIRRE_403",
+      "team_id": "ELC",
+      "info": {
+        "first_name": "Manu",
+        "last_name": "Aguirre",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 8,
+      "positions": [
+        "CM",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 6,
+        "shooting": 5,
+        "power": 5,
+        "control": 6,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "CARLESGILA_404",
+      "team_id": "ELC",
+      "info": {
+        "first_name": "Carles",
+        "last_name": "Gila",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 7,
+      "positions": [
+        "RM",
+        "RM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 5,
+        "shooting": 5,
+        "power": 5,
+        "control": 6,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "YOUSSEFELARABI_405",
+      "team_id": "ELC",
+      "info": {
+        "first_name": "Youssef",
+        "last_name": "El-Arabi",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 9,
+      "positions": [
+        "SC"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 5,
+        "shooting": 7,
+        "power": 7,
+        "control": 6,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "ANGELRODRIGUEZ_406",
+      "team_id": "ELC",
+      "info": {
+        "first_name": "Angel",
+        "last_name": "Rodriguez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 10,
+      "positions": [
+        "SC",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 5,
+        "shooting": 6,
+        "power": 5,
+        "control": 6,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "FIDELARIZA_407",
+      "team_id": "ELC",
+      "info": {
+        "first_name": "Fidel",
+        "last_name": "Ariza",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 11,
+      "positions": [
+        "LM",
+        "LM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 5,
+        "shooting": 4,
+        "power": 5,
+        "control": 6,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "ESTEBANSUAREZ_408",
+      "team_id": "ALM",
+      "info": {
+        "first_name": "Esteban",
+        "last_name": "Suarez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 1,
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "speed": 4,
+        "passing": 5,
+        "shooting": 2,
+        "power": 6,
+        "control": 4,
+        "tackling": 3,
+        "handling": 7,
+        "agility": 4
+      }
+    },
+    {
+      "id": "MICHELMACEDO_409",
+      "team_id": "ALM",
+      "info": {
+        "first_name": "Michel",
+        "last_name": "Macedo",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 19,
+      "positions": [
+        "RB",
+        "RM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 5,
+        "shooting": 4,
+        "power": 5,
+        "control": 6,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "JESUSALVAREZ_410",
+      "team_id": "ALM",
+      "info": {
+        "first_name": "Jesus",
+        "last_name": "Alvarez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 15,
+      "positions": [
+        "CB"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 5,
+        "shooting": 3,
+        "power": 7,
+        "control": 5,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "ALEIXVIDAL_411",
+      "team_id": "ALM",
+      "info": {
+        "first_name": "Aleix",
+        "last_name": "Vidal",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 4,
+      "positions": [
+        "CB",
+        "RB",
+        "RM"
+      ],
+      "stats": {
+        "speed": 8,
+        "passing": 5,
+        "shooting": 4,
+        "power": 5,
+        "control": 6,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 7
+      }
+    },
+    {
+      "id": "FERNANDOPACHECO_412",
+      "team_id": "ALM",
+      "info": {
+        "first_name": "Fernando",
+        "last_name": "Pacheco",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 3,
+      "positions": [
+        "LB"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 5,
+        "shooting": 3,
+        "power": 5,
+        "control": 5,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "VERZAGARCIA_413",
+      "team_id": "ALM",
+      "info": {
+        "first_name": "Verza",
+        "last_name": "Garcia",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 6,
+      "positions": [
+        "DCM",
+        "CM"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 6,
+        "shooting": 4,
+        "power": 6,
+        "control": 6,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "CORONAGARCIA_414",
+      "team_id": "ALM",
+      "info": {
+        "first_name": "Corona",
+        "last_name": "Garcia",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 8,
+      "positions": [
+        "CM",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 7,
+        "shooting": 5,
+        "power": 5,
+        "control": 7,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "SUSOFERNANDEZ_415",
+      "team_id": "ALM",
+      "info": {
+        "first_name": "Suso",
+        "last_name": "Fernandez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 7,
+      "positions": [
+        "RM",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 8,
+        "passing": 7,
+        "shooting": 6,
+        "power": 5,
+        "control": 7,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 7
+      }
+    },
+    {
+      "id": "FERNANDOSORIANO_416",
+      "team_id": "ALM",
+      "info": {
+        "first_name": "Fernando",
+        "last_name": "Soriano",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 10,
+      "positions": [
+        "ACM",
+        "CM"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 7,
+        "shooting": 5,
+        "power": 5,
+        "control": 7,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "RODRIGORIOS_417",
+      "team_id": "ALM",
+      "info": {
+        "first_name": "Rodrigo",
+        "last_name": "Rios",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 9,
+      "positions": [
+        "SC"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 5,
+        "shooting": 6,
+        "power": 6,
+        "control": 6,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "CHARLESDIAS_418",
+      "team_id": "ALM",
+      "info": {
+        "first_name": "Charles",
+        "last_name": "Dias",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 11,
+      "positions": [
+        "SC",
+        "RM"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 5,
+        "shooting": 7,
+        "power": 7,
+        "control": 6,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "ROBERTOFERNANDEZ_419",
+      "team_id": "GRA",
+      "info": {
+        "first_name": "Roberto",
+        "last_name": "Fernandez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 1,
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 6,
+        "shooting": 2,
+        "power": 6,
+        "control": 5,
+        "tackling": 3,
+        "handling": 7,
+        "agility": 5
+      }
+    },
+    {
+      "id": "ALLANNYOM_420",
+      "team_id": "GRA",
+      "info": {
+        "first_name": "Allan",
+        "last_name": "Nyom",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 2,
+      "positions": [
+        "RB"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 5,
+        "shooting": 3,
+        "power": 6,
+        "control": 5,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "DIEGOMAINZ_421",
+      "team_id": "GRA",
+      "info": {
+        "first_name": "Diego",
+        "last_name": "Mainz",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 4,
+      "positions": [
+        "CB"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 5,
+        "shooting": 3,
+        "power": 6,
+        "control": 5,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "JEISONMURILLO_422",
+      "team_id": "GRA",
+      "info": {
+        "first_name": "Jeison",
+        "last_name": "Murillo",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 24,
+      "positions": [
+        "CB"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 5,
+        "shooting": 3,
+        "power": 7,
+        "control": 6,
+        "tackling": 7,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "BRANCOUCHE_423",
+      "team_id": "GRA",
+      "info": {
+        "first_name": "Branco",
+        "last_name": "Uche",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 15,
+      "positions": [
+        "LB"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 5,
+        "shooting": 3,
+        "power": 5,
+        "control": 5,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "ITURRAMARCOS_424",
+      "team_id": "GRA",
+      "info": {
+        "first_name": "Iturra",
+        "last_name": "Marcos",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 6,
+      "positions": [
+        "DCM",
+        "CB"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 6,
+        "shooting": 4,
+        "power": 6,
+        "control": 6,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "FRANRICO_425",
+      "team_id": "GRA",
+      "info": {
+        "first_name": "Fran",
+        "last_name": "Rico",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 8,
+      "positions": [
+        "CM",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 7,
+        "shooting": 5,
+        "power": 5,
+        "control": 7,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "YOUSSEFELARABI_426",
+      "team_id": "GRA",
+      "info": {
+        "first_name": "Youssef",
+        "last_name": "El-Arabi",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 9,
+      "positions": [
+        "SC"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 5,
+        "shooting": 7,
+        "power": 7,
+        "control": 6,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "ODIONIGHALO_427",
+      "team_id": "GRA",
+      "info": {
+        "first_name": "Odion",
+        "last_name": "Ighalo",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 11,
+      "positions": [
+        "SC",
+        "RM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 5,
+        "shooting": 7,
+        "power": 7,
+        "control": 6,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "PITIMARTINEZ_428",
+      "team_id": "GRA",
+      "info": {
+        "first_name": "Piti",
+        "last_name": "Martinez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 7,
+      "positions": [
+        "RM",
+        "RM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 6,
+        "shooting": 5,
+        "power": 5,
+        "control": 6,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "JHONCORDOBA_429",
+      "team_id": "GRA",
+      "info": {
+        "first_name": "Jhon",
+        "last_name": "Cordoba",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 10,
+      "positions": [
+        "SC"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 4,
+        "shooting": 6,
+        "power": 7,
+        "control": 5,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "ANDRESFERNANDEZ_430",
+      "team_id": "OSA",
+      "info": {
+        "first_name": "Andres",
+        "last_name": "Fernandez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 1,
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 6,
+        "shooting": 2,
+        "power": 6,
+        "control": 5,
+        "tackling": 3,
+        "handling": 7,
+        "agility": 5
+      }
+    },
+    {
+      "id": "MARCIANOSANCHEZ_431",
+      "team_id": "OSA",
+      "info": {
+        "first_name": "Marciano",
+        "last_name": "Sanchez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 2,
+      "positions": [
+        "RB"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 5,
+        "shooting": 4,
+        "power": 5,
+        "control": 5,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "MIGUELFLANO_432",
+      "team_id": "OSA",
+      "info": {
+        "first_name": "Miguel",
+        "last_name": "Flano",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 4,
+      "positions": [
+        "CB",
+        "RB"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 5,
+        "shooting": 3,
+        "power": 6,
+        "control": 5,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "ARRIBASLOPEZ_433",
+      "team_id": "OSA",
+      "info": {
+        "first_name": "Arribas",
+        "last_name": "Lopez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 15,
+      "positions": [
+        "CB"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 5,
+        "shooting": 3,
+        "power": 6,
+        "control": 5,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "OIERSANJURJO_434",
+      "team_id": "OSA",
+      "info": {
+        "first_name": "Oier",
+        "last_name": "Sanjurjo",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 3,
+      "positions": [
+        "LB",
+        "LM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 5,
+        "shooting": 4,
+        "power": 5,
+        "control": 6,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "FRANCISCOSILVA_435",
+      "team_id": "OSA",
+      "info": {
+        "first_name": "Francisco",
+        "last_name": "Silva",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 6,
+      "positions": [
+        "DCM",
+        "CB"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 6,
+        "shooting": 4,
+        "power": 7,
+        "control": 6,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "ROBERTOTORRES_436",
+      "team_id": "OSA",
+      "info": {
+        "first_name": "Roberto",
+        "last_name": "Torres",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 8,
+      "positions": [
+        "CM",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 7,
+        "shooting": 6,
+        "power": 5,
+        "control": 7,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "EMILIANOARMENTEROS_437",
+      "team_id": "OSA",
+      "info": {
+        "first_name": "Emiliano",
+        "last_name": "Armenteros",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 10,
+      "positions": [
+        "ACM",
+        "LM"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 7,
+        "shooting": 5,
+        "power": 5,
+        "control": 7,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "ORIOLRIERA_438",
+      "team_id": "OSA",
+      "info": {
+        "first_name": "Oriol",
+        "last_name": "Riera",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 9,
+      "positions": [
+        "SC"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 5,
+        "shooting": 7,
+        "power": 7,
+        "control": 6,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "ARIELRODRIGUEZ_439",
+      "team_id": "OSA",
+      "info": {
+        "first_name": "Ariel",
+        "last_name": "Rodriguez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 7,
+      "positions": [
+        "RM",
+        "SC"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 5,
+        "shooting": 6,
+        "power": 5,
+        "control": 6,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "MIGUELDELASCUEVAS_440",
+      "team_id": "OSA",
+      "info": {
+        "first_name": "Miguel",
+        "last_name": "de las Cuevas",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 11,
+      "positions": [
+        "ACM",
+        "CM"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 7,
+        "shooting": 5,
+        "power": 5,
+        "control": 7,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "DIEGOMARIÑO_441",
+      "team_id": "VLL",
+      "info": {
+        "first_name": "Diego",
+        "last_name": "Mariño",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 1,
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 6,
+        "shooting": 2,
+        "power": 6,
+        "control": 5,
+        "tackling": 3,
+        "handling": 7,
+        "agility": 6
+      }
+    },
+    {
+      "id": "PEDROLOPEZ_442",
+      "team_id": "VLL",
+      "info": {
+        "first_name": "Pedro",
+        "last_name": "Lopez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 2,
+      "positions": [
+        "RB"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 5,
+        "shooting": 4,
+        "power": 5,
+        "control": 5,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "JESUSRUEDA_443",
+      "team_id": "VLL",
+      "info": {
+        "first_name": "Jesus",
+        "last_name": "Rueda",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 4,
+      "positions": [
+        "CB"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 5,
+        "shooting": 3,
+        "power": 6,
+        "control": 5,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "HENRIQUESERON_444",
+      "team_id": "VLL",
+      "info": {
+        "first_name": "Henrique",
+        "last_name": "Seron",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 15,
+      "positions": [
+        "CB"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 5,
+        "shooting": 3,
+        "power": 6,
+        "control": 5,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "ANTONIOBARRAGAN_445",
+      "team_id": "VLL",
+      "info": {
+        "first_name": "Antonio",
+        "last_name": "Barragan",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 3,
+      "positions": [
+        "LB",
+        "LM"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 5,
+        "shooting": 4,
+        "power": 5,
+        "control": 5,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "ALVARORUBIO_446",
+      "team_id": "VLL",
+      "info": {
+        "first_name": "Alvaro",
+        "last_name": "Rubio",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 6,
+      "positions": [
+        "DCM",
+        "CM"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 7,
+        "shooting": 4,
+        "power": 5,
+        "control": 7,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "VICTORPEREZ_447",
+      "team_id": "VLL",
+      "info": {
+        "first_name": "Victor",
+        "last_name": "Perez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 8,
+      "positions": [
+        "CM",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 7,
+        "shooting": 5,
+        "power": 5,
+        "control": 7,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 5
+      }
+    },
+    {
+      "id": "OMARRAMOS_448",
+      "team_id": "VLL",
+      "info": {
+        "first_name": "Omar",
+        "last_name": "Ramos",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 7,
+      "positions": [
+        "RM",
+        "ACM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 6,
+        "shooting": 5,
+        "power": 5,
+        "control": 6,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "PATRICKEBERT_449",
+      "team_id": "VLL",
+      "info": {
+        "first_name": "Patrick",
+        "last_name": "Ebert",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 10,
+      "positions": [
+        "ACM",
+        "LM",
+        "RM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 7,
+        "shooting": 6,
+        "power": 5,
+        "control": 7,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 7
+      }
+    },
+    {
+      "id": "JAVIGUERRA_450",
+      "team_id": "VLL",
+      "info": {
+        "first_name": "Javi",
+        "last_name": "Guerra",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 9,
+      "positions": [
+        "SC"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 5,
+        "shooting": 7,
+        "power": 8,
+        "control": 6,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "MANUCHOGONCALVES_451",
+      "team_id": "VLL",
+      "info": {
+        "first_name": "Manucho",
+        "last_name": "Goncalves",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 11,
+      "positions": [
+        "SC",
+        "CB"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 4,
+        "shooting": 7,
+        "power": 8,
+        "control": 5,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "ADRIANSANMIGUEL_452",
+      "team_id": "BET",
+      "info": {
+        "first_name": "Adrian",
+        "last_name": "San Miguel",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 1,
+      "positions": [
+        "GK"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 6,
+        "shooting": 2,
+        "power": 6,
+        "control": 5,
+        "tackling": 3,
+        "handling": 7,
+        "agility": 6
+      }
+    },
+    {
+      "id": "JUANPARODRIGUEZ_453",
+      "team_id": "BET",
+      "info": {
+        "first_name": "Juanpa",
+        "last_name": "Rodriguez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 2,
+      "positions": [
+        "RB"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 5,
+        "shooting": 4,
+        "power": 5,
+        "control": 6,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "ANTONIOAMAYA_454",
+      "team_id": "BET",
+      "info": {
+        "first_name": "Antonio",
+        "last_name": "Amaya",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 4,
+      "positions": [
+        "CB"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 5,
+        "shooting": 3,
+        "power": 6,
+        "control": 5,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "PAULANTONIO_455",
+      "team_id": "BET",
+      "info": {
+        "first_name": "Paul",
+        "last_name": "Antonio",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 15,
+      "positions": [
+        "CB",
+        "LB"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 5,
+        "shooting": 3,
+        "power": 6,
+        "control": 5,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "ALEXMARTINEZ_456",
+      "team_id": "BET",
+      "info": {
+        "first_name": "Alex",
+        "last_name": "Martinez",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 3,
+      "positions": [
+        "LB",
+        "LM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 5,
+        "shooting": 4,
+        "power": 5,
+        "control": 6,
+        "tackling": 5,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "NONOGARCIA_457",
+      "team_id": "BET",
+      "info": {
+        "first_name": "Nono",
+        "last_name": "Garcia",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 6,
+      "positions": [
+        "DCM",
+        "CB"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 6,
+        "shooting": 4,
+        "power": 6,
+        "control": 6,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "XAVITORRES_458",
+      "team_id": "BET",
+      "info": {
+        "first_name": "Xavi",
+        "last_name": "Torres",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 8,
+      "positions": [
+        "CM",
+        "DCM"
+      ],
+      "stats": {
+        "speed": 5,
+        "passing": 6,
+        "shooting": 4,
+        "power": 6,
+        "control": 6,
+        "tackling": 6,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "SALVASEVILLA_459",
+      "team_id": "BET",
+      "info": {
+        "first_name": "Salva",
+        "last_name": "Sevilla",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 10,
+      "positions": [
+        "ACM",
+        "CM"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 7,
+        "shooting": 5,
+        "power": 5,
+        "control": 7,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "JORGEMOLINA_460",
+      "team_id": "BET",
+      "info": {
+        "first_name": "Jorge",
+        "last_name": "Molina",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 9,
+      "positions": [
+        "SC"
+      ],
+      "stats": {
+        "speed": 6,
+        "passing": 5,
+        "shooting": 7,
+        "power": 7,
+        "control": 6,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 4
+      }
+    },
+    {
+      "id": "RUBENCASTRO_461",
+      "team_id": "BET",
+      "info": {
+        "first_name": "Ruben",
+        "last_name": "Castro",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 11,
+      "positions": [
+        "SC",
+        "RM"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 6,
+        "shooting": 7,
+        "power": 5,
+        "control": 7,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 6
+      }
+    },
+    {
+      "id": "LEOBAPTISTAO_462",
+      "team_id": "BET",
+      "info": {
+        "first_name": "Leo",
+        "last_name": "Baptistao",
+        "skin": 3,
+        "hair": "BROWN",
+        "hairstyle": "SHORT",
+        "facial_hair": "NONE"
+      },
+      "shirt_number": 7,
+      "positions": [
+        "RM",
+        "ACM",
+        "SC"
+      ],
+      "stats": {
+        "speed": 7,
+        "passing": 6,
+        "shooting": 6,
+        "power": 6,
+        "control": 6,
+        "tackling": 4,
+        "handling": 1,
+        "agility": 6
+      }
+    }
+  ],
+  "teams": [
+    {
+      "id": "ATM",
+      "name": "Atletico Madrid",
+      "short_name": "Atletico",
+      "kits": {
+        "home": {
+          "style": "STRIPES",
+          "shirt_primary": "RED",
+          "shirt_secondary": "BLUE_DARK",
+          "shorts": "BLUE_DARK",
+          "socks": "BLUE_DARK"
+        },
+        "away": {
+          "style": "SOLID",
+          "shirt_primary": "BLUE_DARK",
+          "shirt_secondary": "BLUE_DARK",
+          "shorts": "BLUE_DARK",
+          "socks": "BLUE_DARK"
+        }
+      },
+      "formation": "4-4-2",
+      "first_xi": [
+        "THIBAUTCOURTOIS_238",
+        "JUANFRANTORRES_239",
+        "DIEGOGODIN_240",
+        "MIRANDABARROS_241",
+        "FELIPELUIS_242",
+        "TIAGOMENDES_243",
+        "KOKERESURRECCION_244",
+        "RAULGARCIA_245",
+        "ARDATURAN_246",
+        "DAVIDVILLA_247",
+        "DIEGOCOSTA_248"
+      ]
+    },
+    {
+      "id": "FCB",
+      "name": "FC Barcelona",
+      "short_name": "Barcelona",
+      "kits": {
+        "home": {
+          "style": "STRIPES",
+          "shirt_primary": "BLUE_DARK",
+          "shirt_secondary": "MAROON",
+          "shorts": "BLUE_DARK",
+          "socks": "BLUE_DARK"
+        },
+        "away": {
+          "style": "SOLID",
+          "shirt_primary": "YELLOW",
+          "shirt_secondary": "YELLOW",
+          "shorts": "YELLOW",
+          "socks": "YELLOW"
+        }
+      },
+      "formation": "4-3-3",
+      "first_xi": [
+        "VICTORVALDES_251",
+        "DANIALVES_252",
+        "GERARDPIQUE_253",
+        "CARLESPUYOL_254",
+        "JORDIALBA_255",
+        "SERGIOBUSQUETS_256",
+        "XAVIHERNANDEZ_257",
+        "ANDRESINIESTA_258",
+        "LIONELMESSI_259",
+        "PEDRORODRIGUEZ_260",
+        "ALEXISSANCHEZ_261"
+      ]
+    },
+    {
+      "id": "RMA",
+      "name": "Real Madrid",
+      "short_name": "Real Madrid",
+      "kits": {
+        "home": {
+          "style": "SOLID",
+          "shirt_primary": "WHITE",
+          "shirt_secondary": "BLUE_DARK",
+          "shorts": "WHITE",
+          "socks": "WHITE"
+        },
+        "away": {
+          "style": "SOLID",
+          "shirt_primary": "BLUE_DARK",
+          "shirt_secondary": "BLUE_DARK",
+          "shorts": "BLUE_DARK",
+          "socks": "BLUE_DARK"
+        }
+      },
+      "formation": "4-3-3",
+      "first_xi": [
+        "DIEGOLOPEZ_263",
+        "DANIELCARVAJAL_264",
+        "SERGIORAMOS_265",
+        "PEPELIMA_266",
+        "MARCELOVIEIRA_267",
+        "XABIALONSO_268",
+        "LUKAMODRIC_269",
+        "ANGELDIMARIA_270",
+        "GARETHBALE_271",
+        "KARIMBENZEMA_272",
+        "CRISTIANORONALDO_273"
+      ]
+    },
+    {
+      "id": "ATH",
+      "name": "Athletic Bilbao",
+      "short_name": "Bilbao",
+      "kits": {
+        "home": {
+          "style": "STRIPES",
+          "shirt_primary": "RED",
+          "shirt_secondary": "WHITE",
+          "shorts": "BLACK",
+          "socks": "RED"
+        },
+        "away": {
+          "style": "SOLID",
+          "shirt_primary": "GREEN_DARK",
+          "shirt_secondary": "GREEN_DARK",
+          "shorts": "BLACK",
+          "socks": "GREEN_DARK"
+        }
+      },
+      "formation": "4-4-2",
+      "first_xi": [
+        "GORKAIRAIZOZ_276",
+        "ANDONIIRAOLA_277",
+        "AYMERICLAPORTE_278",
+        "CARLOSGURPEGI_279",
+        "MIKELBALENCIAGA_280",
+        "ANDERITURRASPE_281",
+        "MIKELSANJOSE_282",
+        "MARKELSUSAETA_283",
+        "IKERMUNIAIN_284",
+        "ARITZADURIZ_285",
+        "INAKIWILLIAMS_286"
+      ]
+    },
+    {
+      "id": "SEV",
+      "name": "Sevilla",
+      "short_name": "Sevilla",
+      "kits": {
+        "home": {
+          "style": "SOLID",
+          "shirt_primary": "WHITE",
+          "shirt_secondary": "RED",
+          "shorts": "WHITE",
+          "socks": "WHITE"
+        },
+        "away": {
+          "style": "SOLID",
+          "shirt_primary": "RED",
+          "shirt_secondary": "RED",
+          "shorts": "WHITE",
+          "socks": "RED"
+        }
+      },
+      "formation": "4-2-3-1",
+      "first_xi": [
+        "BETOGOMES_287",
+        "COKEANDUJAR_288",
+        "NICOLASPAREJA_289",
+        "DANIELCARRICO_290",
+        "ALBERTOMORENO_291",
+        "IVANRAKITIC_292",
+        "VITOLOGARCIA_293",
+        "STEPHANEMBIA_294",
+        "JOSEANTONIOREYES_295",
+        "KEVINGAMEIRO_296",
+        "CARLOSBACCA_297"
+      ]
+    },
+    {
+      "id": "VIL",
+      "name": "Villarreal",
+      "short_name": "Villarreal",
+      "kits": {
+        "home": {
+          "style": "SOLID",
+          "shirt_primary": "YELLOW",
+          "shirt_secondary": "YELLOW",
+          "shorts": "BLUE_DARK",
+          "socks": "YELLOW"
+        },
+        "away": {
+          "style": "SOLID",
+          "shirt_primary": "BLUE_DARK",
+          "shirt_secondary": "BLUE_DARK",
+          "shorts": "YELLOW",
+          "socks": "BLUE_DARK"
+        }
+      },
+      "formation": "4-2-3-1",
+      "first_xi": [
+        "SERGIOASENJO_298",
+        "MARIOGASPAR_299",
+        "ERICBAILLY_300",
+        "VICTORRUIZ_301",
+        "JAUMECOSTA_302",
+        "BRUNOSORIANO_303",
+        "MANUTRIGUEROS_304",
+        "JONATHANDOSSANTOS_305",
+        "GIOVANIDOSSANTOS_306",
+        "IKECHUKWUUCHE_307",
+        "LUCIANOVIETTO_308"
+      ]
+    },
+    {
+      "id": "RSO",
+      "name": "Real Sociedad",
+      "short_name": "R. Sociedad",
+      "kits": {
+        "home": {
+          "style": "STRIPES",
+          "shirt_primary": "BLUE_DARK",
+          "shirt_secondary": "WHITE",
+          "shorts": "WHITE",
+          "socks": "BLUE_DARK"
+        },
+        "away": {
+          "style": "SOLID",
+          "shirt_primary": "GREEN_FOREST",
+          "shirt_secondary": "GREEN_FOREST",
+          "shorts": "WHITE",
+          "socks": "GREEN_FOREST"
+        }
+      },
+      "formation": "4-2-3-1",
+      "first_xi": [
+        "ENAUTZUBIKARAI_309",
+        "CARLOSMARTINEZ_310",
+        "INIGOMARTINEZ_311",
+        "MIKELGONZALEZ_312",
+        "ALBERTODELABELLA_313",
+        "ASIERILLARRAMENDI_314",
+        "DAVIDZURUTUZA_315",
+        "SERGIOCANALES_316",
+        "ANTOINEGRIEZMANN_317",
+        "CARLOSVELA_318",
+        "HARISSEFEROVIC_319"
+      ]
+    },
+    {
+      "id": "VAL",
+      "name": "Valencia",
+      "short_name": "Valencia",
+      "kits": {
+        "home": {
+          "style": "SOLID",
+          "shirt_primary": "WHITE",
+          "shirt_secondary": "BLACK",
+          "shorts": "BLACK",
+          "socks": "WHITE"
+        },
+        "away": {
+          "style": "SOLID",
+          "shirt_primary": "BLACK",
+          "shirt_secondary": "BLACK",
+          "shorts": "WHITE",
+          "socks": "BLACK"
+        }
+      },
+      "formation": "4-2-3-1",
+      "first_xi": [
+        "DIEGOALVES_320",
+        "ANTONIOBARRAGAN_321",
+        "JEREMYMATHIEU_322",
+        "NICOLASOTAMENDI_323",
+        "JOSEGAYA_324",
+        "DANIPAREJO_325",
+        "JAVIFUEGO_326",
+        "SOFIANEFEGHOULI_327",
+        "PABLOPIATTI_328",
+        "PACOALCACER_329",
+        "JONASGONZAGA_330"
+      ]
+    },
+    {
+      "id": "CEL",
+      "name": "Celta Vigo",
+      "short_name": "Celta",
+      "kits": {
+        "home": {
+          "style": "SOLID",
+          "shirt_primary": "BLUE_LIGHT",
+          "shirt_secondary": "WHITE",
+          "shorts": "WHITE",
+          "socks": "BLUE_LIGHT"
+        },
+        "away": {
+          "style": "SOLID",
+          "shirt_primary": "RED",
+          "shirt_secondary": "RED",
+          "shorts": "WHITE",
+          "socks": "RED"
+        }
+      },
+      "formation": "4-2-3-1",
+      "first_xi": [
+        "YOELRODRIGUEZ_331",
+        "HUGOMALLO_332",
+        "GUSTAVOCABRAL_333",
+        "DAVIDCOSTAS_334",
+        "JONNYOTTO_335",
+        "AUGUSTOFERNANDEZ_336",
+        "ALEXLOPEZ_337",
+        "NOLITOGALDO_338",
+        "FABIANORELLANA_339",
+        "CHARLESDIAS_340",
+        "RAFINHAALCANTARA_341"
+      ]
+    },
+    {
+      "id": "LEV",
+      "name": "Levante",
+      "short_name": "Levante",
+      "kits": {
+        "home": {
+          "style": "SOLID",
+          "shirt_primary": "BLUE_DARK",
+          "shirt_secondary": "RED",
+          "shorts": "BLUE_DARK",
+          "socks": "BLUE_DARK"
+        },
+        "away": {
+          "style": "SOLID",
+          "shirt_primary": "RED",
+          "shirt_secondary": "BLUE_DARK",
+          "shorts": "RED",
+          "socks": "RED"
+        }
+      },
+      "formation": "4-4-2",
+      "first_xi": [
+        "KEYLORNAVAS_342",
+        "JUANBERNAT_343",
+        "DAVIDNAVARRO_344",
+        "CARLESPINTO_345",
+        "PEDROLOPEZ_346",
+        "PAPEDIOP_347",
+        "JOSECAMPANA_348",
+        "VICTORCASADESUS_349",
+        "RUBENGARCIA_350",
+        "DAVIDBARRAL_351",
+        "PAPABABACAR_352"
+      ]
+    },
+    {
+      "id": "MAL",
+      "name": "Malaga",
+      "short_name": "Malaga",
+      "kits": {
+        "home": {
+          "style": "STRIPES",
+          "shirt_primary": "BLUE_LIGHT",
+          "shirt_secondary": "WHITE",
+          "shorts": "BLUE_DARK",
+          "socks": "BLUE_LIGHT"
+        },
+        "away": {
+          "style": "SOLID",
+          "shirt_primary": "BLACK",
+          "shirt_secondary": "BLUE_LIGHT",
+          "shorts": "BLACK",
+          "socks": "BLACK"
+        }
+      },
+      "formation": "4-4-2",
+      "first_xi": [
+        "WILLYCABALLERO_353",
+        "JESUSGAMEZ_354",
+        "WELIGTONOLIVEIRA_355",
+        "SERGIOSANCHEZ_356",
+        "ANTONIOLUNA_357",
+        "IGNACIOCAMACHO_358",
+        "PEDROTROSCA_359",
+        "SAMUELGARCIA_360",
+        "JUANMILOPEZ_361",
+        "ROQUESANTACRUZ_362",
+        "NORDINAMRABAT_363"
+      ]
+    },
+    {
+      "id": "RAY",
+      "name": "Rayo Vallecano",
+      "short_name": "Rayo",
+      "kits": {
+        "home": {
+          "style": "SOLID",
+          "shirt_primary": "WHITE",
+          "shirt_secondary": "RED",
+          "shorts": "WHITE",
+          "socks": "WHITE"
+        },
+        "away": {
+          "style": "SOLID",
+          "shirt_primary": "RED",
+          "shirt_secondary": "RED",
+          "shorts": "WHITE",
+          "socks": "RED"
+        }
+      },
+      "formation": "4-2-3-1",
+      "first_xi": [
+        "RUBENMARTINEZ_364",
+        "TITOGOMEZ_365",
+        "ANTONIOAMAYA_366",
+        "ALEJANDROGALVEZ_367",
+        "JOSECASADO_368",
+        "ROBERTOTRASHORRAS_369",
+        "ADRIANGONZALEZ_370",
+        "ALBERTOBUENO_371",
+        "JOAQUINLARRIVEY_372",
+        "IAGOFALQUE_373",
+        "NERYCASTILLO_374"
+      ]
+    },
+    {
+      "id": "GET",
+      "name": "Getafe",
+      "short_name": "Getafe",
+      "kits": {
+        "home": {
+          "style": "SOLID",
+          "shirt_primary": "BLUE_DARK",
+          "shirt_secondary": "BLUE_DARK",
+          "shorts": "BLUE_DARK",
+          "socks": "BLUE_DARK"
+        },
+        "away": {
+          "style": "SOLID",
+          "shirt_primary": "WHITE",
+          "shirt_secondary": "BLUE_DARK",
+          "shorts": "WHITE",
+          "socks": "WHITE"
+        }
+      },
+      "formation": "4-2-3-1",
+      "first_xi": [
+        "MOYAGARCIA_375",
+        "JUANVALERA_376",
+        "ALEXISRUANO_377",
+        "LICABORDIGNON_378",
+        "ESCUDEROGARCIA_379",
+        "BORJAFERNANDEZ_380",
+        "PEDROLEON_381",
+        "DIEGOCASTRO_382",
+        "PABLOSARABIA_383",
+        "ADRIANCOLUNGA_384",
+        "CIPRIANMARICA_385"
+      ]
+    },
+    {
+      "id": "ESP",
+      "name": "Espanyol",
+      "short_name": "Espanyol",
+      "kits": {
+        "home": {
+          "style": "STRIPES",
+          "shirt_primary": "BLUE_DARK",
+          "shirt_secondary": "WHITE",
+          "shorts": "BLUE_DARK",
+          "socks": "BLUE_DARK"
+        },
+        "away": {
+          "style": "SOLID",
+          "shirt_primary": "YELLOW",
+          "shirt_secondary": "BLUE_DARK",
+          "shorts": "YELLOW",
+          "socks": "YELLOW"
+        }
+      },
+      "formation": "4-2-3-1",
+      "first_xi": [
+        "KIKOCASILLA_386",
+        "JAVILOPEZ_387",
+        "HECTORMORENO_388",
+        "RAULRODRIGUEZ_389",
+        "DIDACVILA_390",
+        "DAVIDLOPEZ_391",
+        "JOSECANALES_392",
+        "SERGIOGARCIA_393",
+        "CHRISTIANSTUANI_394",
+        "FELIPECAICEDO_395",
+        "VICTORSANCHEZ_396"
+      ]
+    },
+    {
+      "id": "ELC",
+      "name": "Elche",
+      "short_name": "Elche",
+      "kits": {
+        "home": {
+          "style": "SOLID",
+          "shirt_primary": "WHITE",
+          "shirt_secondary": "GREEN_DARK",
+          "shorts": "WHITE",
+          "socks": "WHITE"
+        },
+        "away": {
+          "style": "SOLID",
+          "shirt_primary": "GREEN_DARK",
+          "shirt_secondary": "GREEN_DARK",
+          "shorts": "WHITE",
+          "socks": "GREEN_DARK"
+        }
+      },
+      "formation": "4-4-2",
+      "first_xi": [
+        "TOÑOMARTINEZ_397",
+        "DAMIANSUAREZ_398",
+        "EDUALBACAR_399",
+        "PELELOZANO_400",
+        "FERRANCOROMINAS_401",
+        "JOSEAGUILAR_402",
+        "MANUAGUIRRE_403",
+        "CARLESGILA_404",
+        "YOUSSEFELARABI_405",
+        "ANGELRODRIGUEZ_406",
+        "FIDELARIZA_407"
+      ]
+    },
+    {
+      "id": "ALM",
+      "name": "Almeria",
+      "short_name": "Almeria",
+      "kits": {
+        "home": {
+          "style": "STRIPES",
+          "shirt_primary": "RED",
+          "shirt_secondary": "WHITE",
+          "shorts": "WHITE",
+          "socks": "RED"
+        },
+        "away": {
+          "style": "SOLID",
+          "shirt_primary": "BLUE_DARK",
+          "shirt_secondary": "BLUE_DARK",
+          "shorts": "WHITE",
+          "socks": "BLUE_DARK"
+        }
+      },
+      "formation": "4-2-3-1",
+      "first_xi": [
+        "ESTEBANSUAREZ_408",
+        "MICHELMACEDO_409",
+        "JESUSALVAREZ_410",
+        "ALEIXVIDAL_411",
+        "FERNANDOPACHECO_412",
+        "VERZAGARCIA_413",
+        "CORONAGARCIA_414",
+        "SUSOFERNANDEZ_415",
+        "FERNANDOSORIANO_416",
+        "RODRIGORIOS_417",
+        "CHARLESDIAS_418"
+      ]
+    },
+    {
+      "id": "GRA",
+      "name": "Granada",
+      "short_name": "Granada",
+      "kits": {
+        "home": {
+          "style": "STRIPES",
+          "shirt_primary": "RED",
+          "shirt_secondary": "BLUE_DARK",
+          "shorts": "BLUE_DARK",
+          "socks": "RED"
+        },
+        "away": {
+          "style": "SOLID",
+          "shirt_primary": "BLUE_DARK",
+          "shirt_secondary": "BLUE_DARK",
+          "shorts": "WHITE",
+          "socks": "BLUE_DARK"
+        }
+      },
+      "formation": "4-4-2",
+      "first_xi": [
+        "ROBERTOFERNANDEZ_419",
+        "ALLANNYOM_420",
+        "DIEGOMAINZ_421",
+        "JEISONMURILLO_422",
+        "BRANCOUCHE_423",
+        "ITURRAMARCOS_424",
+        "FRANRICO_425",
+        "YOUSSEFELARABI_426",
+        "ODIONIGHALO_427",
+        "PITIMARTINEZ_428",
+        "JHONCORDOBA_429"
+      ]
+    },
+    {
+      "id": "OSA",
+      "name": "Osasuna",
+      "short_name": "Osasuna",
+      "kits": {
+        "home": {
+          "style": "SOLID",
+          "shirt_primary": "RED",
+          "shirt_secondary": "BLUE_DARK",
+          "shorts": "BLUE_DARK",
+          "socks": "RED"
+        },
+        "away": {
+          "style": "SOLID",
+          "shirt_primary": "BLUE_DARK",
+          "shirt_secondary": "BLUE_DARK",
+          "shorts": "WHITE",
+          "socks": "BLUE_DARK"
+        }
+      },
+      "formation": "4-4-2",
+      "first_xi": [
+        "ANDRESFERNANDEZ_430",
+        "MARCIANOSANCHEZ_431",
+        "MIGUELFLANO_432",
+        "ARRIBASLOPEZ_433",
+        "OIERSANJURJO_434",
+        "FRANCISCOSILVA_435",
+        "ROBERTOTORRES_436",
+        "EMILIANOARMENTEROS_437",
+        "ORIOLRIERA_438",
+        "ARIELRODRIGUEZ_439",
+        "MIGUELDELASCUEVAS_440"
+      ]
+    },
+    {
+      "id": "VLL",
+      "name": "Real Valladolid",
+      "short_name": "Valladolid",
+      "kits": {
+        "home": {
+          "style": "STRIPES",
+          "shirt_primary": "PURPLE",
+          "shirt_secondary": "WHITE",
+          "shorts": "PURPLE",
+          "socks": "PURPLE"
+        },
+        "away": {
+          "style": "SOLID",
+          "shirt_primary": "WHITE",
+          "shirt_secondary": "PURPLE",
+          "shorts": "WHITE",
+          "socks": "WHITE"
+        }
+      },
+      "formation": "4-2-3-1",
+      "first_xi": [
+        "DIEGOMARIÑO_441",
+        "PEDROLOPEZ_442",
+        "JESUSRUEDA_443",
+        "HENRIQUESERON_444",
+        "ANTONIOBARRAGAN_445",
+        "ALVARORUBIO_446",
+        "VICTORPEREZ_447",
+        "OMARRAMOS_448",
+        "PATRICKEBERT_449",
+        "JAVIGUERRA_450",
+        "MANUCHOGONCALVES_451"
+      ]
+    },
+    {
+      "id": "BET",
+      "name": "Real Betis",
+      "short_name": "Betis",
+      "kits": {
+        "home": {
+          "style": "STRIPES",
+          "shirt_primary": "GREEN_DARK",
+          "shirt_secondary": "WHITE",
+          "shorts": "GREEN_DARK",
+          "socks": "GREEN_DARK"
+        },
+        "away": {
+          "style": "SOLID",
+          "shirt_primary": "WHITE",
+          "shirt_secondary": "GREEN_DARK",
+          "shorts": "WHITE",
+          "socks": "WHITE"
+        }
+      },
+      "formation": "4-2-3-1",
+      "first_xi": [
+        "ADRIANSANMIGUEL_452",
+        "JUANPARODRIGUEZ_453",
+        "ANTONIOAMAYA_454",
+        "PAULANTONIO_455",
+        "ALEXMARTINEZ_456",
+        "NONOGARCIA_457",
+        "XAVITORRES_458",
+        "SALVASEVILLA_459",
+        "JORGEMOLINA_460",
+        "RUBENCASTRO_461",
+        "LEOBAPTISTAO_462"
+      ]
+    }
+  ]
+}
